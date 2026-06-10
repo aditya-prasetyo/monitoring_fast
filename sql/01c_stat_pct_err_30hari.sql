@@ -1,0 +1,24 @@
+-- Stat: % Error Rata-rata 30 Hari
+SELECT CAST(AVG(pct) AS DECIMAL(5,2)) AS [% Error Rata-rata 30H]
+FROM (
+    SELECT CAST(
+        SUM(CASE WHEN TRIM(STATUS_REASON_CODE) IN (
+            'U173','U170','U993','U258','U901','U900',
+            'U902','U172','U904','U908','U912','U314','U171'
+        ) THEN TOTAL ELSE 0 END) * 100.0
+        / NULLIF(SUM(TOTAL), 0)
+    AS DECIMAL(5,2)) AS pct
+    FROM dbo.T_TRN_DET_DAILY
+    WHERE LOG_DATE >= DATEADD(day, -29, CAST(GETDATE() AS DATE))
+      AND LOG_DATE <  CAST(GETDATE() AS DATE)
+    GROUP BY LOG_DATE
+    UNION ALL
+    SELECT CAST(
+        SUM(CASE WHEN TRIM(STATUS_REASON_CODE) IN (
+            'U173','U170','U993','U258','U901','U900',
+            'U902','U172','U904','U908','U912','U314','U171'
+        ) THEN TOTAL ELSE 0 END) * 100.0
+        / NULLIF(SUM(TOTAL), 0)
+    AS DECIMAL(5,2))
+    FROM dbo.T_TRN_LOG_DAILY
+) x

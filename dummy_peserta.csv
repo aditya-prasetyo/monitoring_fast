@@ -1,0 +1,21 @@
+NAMA_PESERTA,BIC_CODE,JENIS_KEPESERTAAN,BANK_SPONSOR,KONFIGURASI_INFRA,PIC_BIFAST,PEJABAT_BERWENANG
+PT Bank Central Asia Tbk,CENAIDJA,PL,Bank Indonesia,OPOC,Budi Santoso,Jahja Setiaatmadja
+PT Bank Rakyat Indonesia (Persero) Tbk,BRINIDJA,PL,Bank Indonesia,OPOC,Andi Prasetyo,Sunarso
+PT Bank Negara Indonesia (Persero) Tbk,BNINIDJA,PL,Bank Indonesia,OPOC,Dewi Kusuma,Royke Tumilaar
+PT Bank Mandiri (Persero) Tbk,BMRIIDJA,PL,Bank Indonesia,Managed Service,Hendra Wijaya,Darmawan Junaidi
+PT Bank CIMB Niaga Tbk,BNIAIDJA,PL,Bank Indonesia,OPOC,Sari Melati,Lani Darmawan
+PT Bank Danamon Indonesia Tbk,BDINIDJA,PL,Bank Indonesia,Managed Service,Riko Firmansyah,Heriyanto Agung
+PT Bank Permata Tbk,BBBAIDJA,PL,Bank Indonesia,OPOC,Tania Putri,Meliza Rusli
+PT Bank OCBC NISP Tbk,NISPIDJA,PL,Bank Indonesia,Managed Service,Agus Setiawan,Parwati Surjaudaja
+PT Bank Tabungan Negara (Persero) Tbk,BTANIDJA,PL,Bank Indonesia,Multitenancy,Nurul Hidayah,Nixon LP Napitupulu
+PT Bank HSBC Indonesia,HSBCIDJA,PL,Bank Indonesia,API Transaksional,Kevin Hartono,Timothy Utama
+PT Citibank Indonesia,CITIIDJX,PL,Bank Indonesia,API Transaksional,Laras Wulandari,Batara Sianturi
+PT Bank ANZ Indonesia,ANZBIDJX,PTL,PT Bank Mandiri (Persero) Tbk,Multitenancy,Firman Hidayat,Simon Ireland
+PT Bank Sahabat Sampoerna,BBIJIDJA,PTL,PT Bank Central Asia Tbk,Managed Service,Retno Anggraini,Ali Rukmijah
+PT Bank Digital BCA,BDINIDJA,PTL,PT Bank Central Asia Tbk,API Informasional,Yoga Pratama,Harmoni Wahyuni
+PT Bank Jago Tbk,ARTO1IDJ,PTL,PT Bank Rakyat Indonesia (Persero) Tbk,Multitenancy,Citra Dewi,Kharim Siregar
+PT Bank Seabank Indonesia,SYCAIDJ1,PTL,PT Bank Mandiri (Persero) Tbk,API Transaksional,Bima Ardiansyah,Georgi Notowidigdo
+PT Bank Neo Commerce Tbk,SYBTIDJ1,PTL,PT Bank Negara Indonesia (Persero) Tbk,Multitenancy,Fauzi Rahman,Tjandra Gunawan
+PT Bank Aladin Syariah,BSDRIDJA,PTL,PT Bank Central Asia Tbk,API Informasional,Indah Permata,Dyah Cahyaningtyas
+PT Bank Ina Perdana Tbk,BSMDIDJA,PTL,PT Bank CIMB Niaga Tbk,Managed Service,Galih Satria,Goenardjo
+PT Bank Amar Indonesia,KSEIIDJ1,PTL,PT Bank Rakyat Indonesia (Persero) Tbk,API Transaksional,Nanda Kusuma,Vishal Tulsiani

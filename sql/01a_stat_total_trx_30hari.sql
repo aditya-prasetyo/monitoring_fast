@@ -1,0 +1,10 @@
+-- Stat: Total Transaksi 30 Hari (H-29 s.d H+0)
+SELECT SUM(v) AS [Total TRX 30 Hari]
+FROM (
+    SELECT SUM(TOTAL) AS v
+    FROM dbo.T_TRN_DET_DAILY
+    WHERE LOG_DATE >= DATEADD(day, -29, CAST(GETDATE() AS DATE))
+      AND LOG_DATE <  CAST(GETDATE() AS DATE)
+    UNION ALL
+    SELECT SUM(TOTAL) FROM dbo.T_TRN_LOG_DAILY
+) x

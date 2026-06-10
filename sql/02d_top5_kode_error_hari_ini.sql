@@ -1,0 +1,11 @@
+-- Table: Top 5 Kode Unexpected Error Hari Ini
+SELECT TOP 5
+    TRIM(STATUS_REASON_CODE) AS [Kode Error],
+    SUM(TOTAL)               AS [Total]
+FROM dbo.T_TRN_LOG_DAILY
+WHERE TRIM(STATUS_REASON_CODE) IN (
+    'U173','U170','U993','U258','U901','U900',
+    'U902','U172','U904','U908','U912','U314','U171'
+)
+GROUP BY TRIM(STATUS_REASON_CODE)
+ORDER BY [Total] DESC
